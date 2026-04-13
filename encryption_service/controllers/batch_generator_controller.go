@@ -222,6 +222,11 @@ func GetYearCode(num int) string {
 		2023: "P",
 		2024: "R",
 		2025: "S",
+		2026: "T",
+		2027: "V",
+		2028: "W",
+		2029: "X",
+		2030: "Y",
 	}
 	return yearMap[num]
 }
